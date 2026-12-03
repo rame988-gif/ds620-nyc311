@@ -32,4 +32,3 @@ One row represents one service request created in January 2025 with the problem 
 
 City of New York, *311 Service Requests from 2020 to Present*. Snapshot retrieved November 29, 2026. [Dataset](https://data.cityofnewyork.us/d/erm2-nwe9) · [Terms of use](https://data.cityofnewyork.us/stories/s/Terms-of-Use/k9k7-3cje)
 
-Generative AI assisted with extraction, code and dashboard development.

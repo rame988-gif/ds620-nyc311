@@ -11,8 +11,6 @@ Which boroughs, days and reporting hours should 311 intake supervisors examine w
 | Material | How to use it |
 | --- | --- |
 | [Interactive dashboard](dashboard.html) | Download the HTML file and open it in a browser. Select Queens to compare its evening peak with the citywide pattern. The dashboard works offline. |
-| [Report (PDF)](DS620_Project_Report.pdf) · [Editable report (Word)](DS620_Project_Report.docx) | Review the methods, results, limitations and recommendations. |
-| [Presentation](Presentation.pdf) | Six slides summarizing the decision and evidence. |
 | [Python notebook](Analysis.ipynb) · [Analysis script](analysis.py) | Inspect the calculations and chart-generation code. |
 | [Request-level extract](requests.csv) · [Download script](download.py) | Inspect the frozen dataset and original NYC Open Data query. |
 | [Borough counts](borough_counts.csv) · [Daily counts](daily_counts.csv) · [Hourly counts](hourly_counts.csv) | Verify the values shown in the dashboard. |
@@ -34,4 +32,4 @@ One row represents one service request created in January 2025 with the problem 
 
 City of New York, *311 Service Requests from 2020 to Present*. Snapshot retrieved November 29, 2026. [Dataset](https://data.cityofnewyork.us/d/erm2-nwe9) · [Terms of use](https://data.cityofnewyork.us/stories/s/Terms-of-Use/k9k7-3cje)
 
-Generative AI assisted with extraction, code, dashboard development and report drafting, as acknowledged in the report.
+Generative AI assisted with extraction, code and dashboard development.
